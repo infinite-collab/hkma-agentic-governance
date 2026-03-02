@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+config/api_config.json
+complaints.csv/
+complaints.csv.zip
+HKMA Competition 2026_Info.txt
+.DS_Store

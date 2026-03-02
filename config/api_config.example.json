@@ -1,0 +1,9 @@
+{
+  "api_key": "YOUR_API_KEY",
+  "base_url": "https://api.openai.com/v1",
+  "model": "gpt-5.2",
+  "temperature": 0.1,
+  "timeout_seconds": 120,
+  "reasoning_effort": "medium",
+  "enable_web_search": true
+}
